@@ -1,7 +1,7 @@
 import os
 from nicegui import ui
 from dotenv import load_dotenv
-from pages import login, home
+from .pages import login, home, registration
 
 
 load_dotenv()

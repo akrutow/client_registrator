@@ -13,4 +13,4 @@ class User(Base):
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
     role: Mapped[str] = mapped_column(String, default='master') # master or admin
 
-    clients: Mapped[list['Client']] = relationship('Client', back_populates='user')
+    # clients: Mapped[list['Client']] = relationship('Client', back_populates='user')
